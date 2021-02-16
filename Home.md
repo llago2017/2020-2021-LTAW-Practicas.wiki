@@ -2,7 +2,7 @@
 ![](https://github.com/llago2017/2020-2021-LTAW-Practicas/blob/main/P0/wiki/logov2.png)
 
 # Contenido
-* Práctica 0
+* [Práctica 0](#Práctica-0)
 * Práctica 1
 * Práctica 2
 * Práctica 3
@@ -22,4 +22,6 @@ A continuación se detalla el equipo utilizado para la realización de las pract
 ## Software
 Para programar se utilizará el programa de VSCode.
 
+# Práctica 0
+Consiste en la creación de esta wiki utilizando Markdown.
 
