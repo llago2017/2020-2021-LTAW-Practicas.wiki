@@ -10,3 +10,16 @@
 
 # CV
 Soy Lorena, estudiante de la **URJC** del grado de *Ingeniería en Sistemas audiovisuales y Multimedia*.
+
+# Descripción técnica
+A continuación se detalla el equipo utilizado para la realización de las practicas.
+## Hardware
+|Dispositivos|Periféricos|
+|---------|-------|
+|Asus convertible| Ratón inalámbrico|
+|PC sobremesa|Ratón y teclado inalámbricos|
+
+## Software
+Para programar se utilizará el programa de VSCode.
+
+
